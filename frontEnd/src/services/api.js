@@ -1,4 +1,4 @@
-const API_BASE = 'https://6ab24ddfd65dcd19aab5239f-api-capstone.myanatomy.ai';
+const API_BASE = 'https://resume-ats-tracker-upvp.onrender.com';
 
 async function request(path, options = {}) {
   let response;
